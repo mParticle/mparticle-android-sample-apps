@@ -74,7 +74,6 @@ dependencies {
     implementation(libs.appcompat)
     implementation(libs.androidx.constraintlayout)
     implementation(libs.androidx.fragment.ktx)
-    implementation(libs.androidx.recyclerview)
 
     // Lifecycle
     implementation(libs.androidx.lifecycle.runtime.ktx)
@@ -97,12 +96,6 @@ dependencies {
 
     // OkHttp
     implementation(platform(libs.okhttp.bom))
-    implementation(libs.okhttp3.okhttp)
-    implementation(libs.squareup.logging.interceptor)
-
-    // Retrofit
-    implementation(libs.com.squareup.retrofit)
-    implementation(libs.com.squareup.retrofit.converter.gson)
 
     // mParticle — bounded upper bound prevents resolving to 6.0.0-rc.1+ on
     // Maven Central, which removed deprecated symbols. See mparticle-android-sdk#710.
@@ -128,15 +121,10 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     androidTestImplementation(libs.androidx.core)
     androidTestImplementation(libs.core.ktx)
-    androidTestImplementation(libs.androidx.espresso.intents)
-    androidTestImplementation(libs.androidx.rules)
-    androidTestImplementation(libs.androidx.truth)
     androidTestImplementation(libs.androidx.runner)
-    androidTestImplementation(libs.truth)
     androidTestImplementation(libs.kotlinx.coroutines.test)
     androidTestImplementation(libs.androidx.core.testing)
     androidTestImplementation(libs.kotlinx.coroutines.test)
-    androidTestImplementation(libs.mockito.kotlin)
 }
 
 fun buildVersionCode(): Int {
